@@ -1,4 +1,6 @@
 # Joineazy - Student & Admin Assignment Dashboard
+## Live Demo
+🔗 [View Live Project](https://student-dashboard-roan-phi.vercel.app/)
 
 A responsive web application built with **React.js** and **Vite** for managing student assignments, submissions, and administrative reviews.
 
