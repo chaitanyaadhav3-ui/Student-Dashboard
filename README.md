@@ -1,16 +1,45 @@
-# React + Vite
+# Joineazy - Student & Admin Assignment Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive web application built with **React.js** and **Vite** for managing student assignments, submissions, and administrative reviews.
 
-Currently, two official plugins are available:
+## 🚀 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Role Switching:** Seamless switching between **Admin** and **Student** views.
+- **Admin Dashboard:**
+  - Create new assignments with unique Assignment IDs.
+  - Review submitted assignments with **Approve** and **Reject** controls.
+- **Student Dashboard:**
+  - View assigned tasks and their current status (`Pending`, `Submitted`, `Approved`, `Rejected`).
+  - Submit assignments easily with real-time status updates.
+- **Data Persistence:** Saves assignment states and submissions locally so data remains intact on page refresh.
 
-## React Compiler
+## 🎥 Project Demo Videos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Watch the complete walkthrough of the application features below:
 
-## Expanding the ESLint configuration
+- **Demo Video (Part 1):** [Watch on Google Drive](https://drive.google.com/file/d/1SI9N6fkUTpxpXug_KFiJBr0JRQSIXkbK/view?usp=drive_link)
+- **Demo Video (Part 2):** [Watch on Google Drive](https://drive.google.com/file/d/13iDSAVY0K9UpvOmX3IFT_Z76truQRxFc/view?usp=drive_link)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3
+- **Build Tool:** Vite
+
+## 💻 How to Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd Student-Dashboard
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
