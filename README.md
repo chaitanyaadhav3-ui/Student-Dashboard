@@ -37,9 +37,9 @@ Watch the complete walkthrough of the application features below:
    ```
 3. Install dependencies:
    ```bash
-   npm install
+   npm.cmd install
    ```
 4. Start the development server:
    ```bash
-   npm run dev
+   npm.cmd run dev
    ```
